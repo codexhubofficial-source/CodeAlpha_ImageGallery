@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUMIÈRE | Visual Stories</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">LUMIÈRE<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+        </div>
+
+        <a href="#gallery" class="nav-button">Explore Work ↗</a>
+    </nav>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <p class="eyebrow">THE ART OF OBSERVATION — EST. 2026</p>
+
+                <h1>Every frame tells<br>
+                    <span>a different story.</span>
+                </h1>
+
+                <p class="hero-description">
+                    A curated collection of moments, places and perspectives
+                    captured through the lens of creativity.
+                </p>
+
+                <a href="#gallery" class="hero-button">
+                    Explore the Gallery <span>↗</span>
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1400"
+                    alt="Beautiful mountain landscape"
+                >
+                <div class="image-caption">
+                    <span>01 / FEATURED FRAME</span>
+                    <span>Nature & Landscapes</span>
+                </div>
+            </div>
+
+            <div class="hero-footer">
+                <span>CURATED VISUAL COLLECTION</span>
+                <span>SCROLL TO DISCOVER ↓</span>
+            </div>
+
+        </section>
+
+        <section class="gallery-section" id="gallery">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">A WORLD THROUGH OUR LENS</p>
+                    <h2>Selected <span>Works.</span></h2>
+                </div>
+
+                <p class="section-description">
+                    Explore a collection of carefully selected photographs
+                    from different corners of the world.
+                </p>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="All">All Works</button>
+                <button class="filter-btn" data-category="Nature">Nature</button>
+                <button class="filter-btn" data-category="Travel">Travel</button>
+                <button class="filter-btn" data-category="Architecture">Architecture</button>
+            </div>
+
+            <div class="gallery"></div>
+
+        </section>
+
+        <section class="about-section" id="about">
+            <p class="eyebrow">BEHIND THE COLLECTION</p>
+            <h2>Photography is the art<br>of <span>seeing differently.</span></h2>
+            <p>
+                LUMIÈRE is a visual gallery celebrating the beauty of
+                everyday moments, extraordinary destinations and
+                creative perspectives.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <a href="#" class="logo">LUMIÈRE<span>.</span></a>
+        <p>© 2026 LUMIÈRE. All rights reserved.</p>
+        <p>CRAFTED WITH CREATIVITY.</p>
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+        <button class="close-btn" aria-label="Close lightbox">&times;</button>
+        <button class="prev-btn" aria-label="Previous image">&#10094;</button>
+
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="">
+            <p id="lightbox-caption"></p>
+        </div>
+
+        <button class="next-btn" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
